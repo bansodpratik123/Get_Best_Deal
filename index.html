@@ -1,42 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Smart Price Tracker – Compare & Track Product Prices</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Price Tracker — Best Deals & Price Alerts</title>
+  <meta name="description" content="Smart Price Tracker — curated deals and price tracking. Track product prices and get alerts. Some links are affiliate links.">
+  <meta name="author" content="REPLACE_YOUR_NAME">
+
+  <!-- Basic structured data for legitimacy (replace URL) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Smart Price Tracker",
+    "url": "https://YOUR_GITHUB_USERNAME.github.io/REPO_NAME/"
+  }
+  </script>
+
+  <style>
+    :root{
+      --accent:#0b74de;
+      --muted:#666;
+      --card-bg:#fff;
+      --page-bg:#f5f7fb;
+      --maxw:1100px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:var(--page-bg);color:#0b2540}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#34b3ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    .site-title{font-size:20px;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:14px}
+    .hero{margin-top:18px;padding:22px;background:linear-gradient(180deg,#fff,#fcfeff);border-radius:14px;box-shadow:0 6px 18px rgba(15,30,60,0.06)}
+    .hero h1{margin:0;font-size:26px}
+    .hero p{color:var(--muted);margin:8px 0 0}
+    .disclosure{margin-top:10px;padding:12px;border-radius:10px;background:#fffbe6;border:1px solid #ffe7a0;color:#6a4a00;font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}
+    .card{background:var(--card-bg);padding:14px;border-radius:12px;box-shadow:0 6px 20px rgba(12,24,48,0.06);display:flex;flex-direction:column;gap:10px}
+    .thumb{width:100%;height:160px;border-radius:10px;background:#eee;background-size:cover;background-position:center;flex-shrink:0}
+    .prod-title{font-weight:600;font-size:15px;margin:0;color:#07203a}
+    .prod-desc{font-size:13px;color:var(--muted);margin:4px 0 8px}
+    .price-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .price{font-weight:700;color:var(--accent)}
+    .cta{display:inline-block;padding:10px 12px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;font-size:14px}
+    footer{margin-top:28px;padding:18px;border-radius:10px;background:#fff;border:1px solid rgba(10,20,30,0.02);color:var(--muted);font-size:14px}
+    @media (max-width:520px){ .hero h1{font-size:20px} .thumb{height:140px} }
+    .meta {font-size:12px;color:var(--muted)}
+  </style>
 </head>
-<body style="font-family: Arial; margin: 40px; max-width: 900px;">
-    <h1>Smart Price Tracker</h1>
-    <p>
-        Welcome to <strong>Smart Price Tracker</strong> — a tool that helps users track
-        product prices across major e-commerce platforms like Amazon, Flipkart, and
-        Myntra. Users can add products, set target prices, and receive alerts when
-        prices drop.
-    </p>
-
-    <h2>What this website does</h2>
-    <ul>
-        <li>Collects publicly available product information.</li>
-        <li>Compares price changes over time.</li>
-        <li>Helps users make better purchasing decisions.</li>
-        <li>Shows price graphs & historical trends (coming soon).</li>
-    </ul>
-
-    <p>
-        This site is part of an ongoing development project — the full application
-        (web + mobile) is under progress.
-    </p>
-
-    <h3>Important Affiliate Disclaimer</h3>
-    <p>
-        Some links on this website may be affiliate links. As an Amazon Associate,
-        I may earn from qualifying purchases.
-    </p>
-
-    <p>
-        <a href="about.html">About</a> |
-        <a href="privacy.html">Privacy Policy</a> |
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">SP</div>
+        <div>
+          <div class="site-title">Smart Price Tracker</div>
+          <div class="meta">Track prices • Save money • Get alerts</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
         <a href="contact.html">Contact</a>
-    </p>
+      </nav>
+    </header>
+
+    <section class="hero" role="region" aria-label="Hero">
+      <h1>Find great deals — we monitor prices so you don't have to</h1>
+      <p>Smart Price Tracker helps users track product prices from major Indian retailers and notifies them when a price drops. Below are selected deals we recommend today.</p>
+
+      <!-- required affiliate disclosure -->
+      <div class="disclosure" role="note">
+        <strong>Affiliate disclosure:</strong> Some links on this page are affiliate links and we may earn a commission if you make a purchase through them, at no extra cost to you.
+        <div style="margin-top:6px;color:var(--muted);font-size:13px;">Prices shown are indicative and may change. We check prices periodically — please confirm the final price on the retailer site before purchase.</div>
+      </div>
+    </section>
+
+    <!-- Product grid -->
+    <main class="grid" role="main" aria-label="Top deals">
+      <!-- Product 1 -->
+      <article class="card" aria-labelledby="p1">
+        <div id="p1" class="prod-title">Deal 1</div>
+        <div class="thumb" style="background-image:url('https://via.placeholder.com/600x400?text=Product+1');"></div>
+        <div class="prod-desc">Top deal curated from major retailers.</div>
+        <div class="price-row">
+          <div>
+            <div class="price">See on retailer</div>
+            <div class="meta">Limited time offer</div>
+          </div>
+          <div style="text-align:right">
+            <a class="cta" href="https://amzn.to/48VPZNX" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="card" aria-labelledby="p2">
+        <div id="p2" class="prod-title">Deal 2</div>
+        <div class="thumb" style="background-image:url('https://via.placeholder.com/600x400?text=Product+2');"></div>
+        <div class="prod-desc">Hand-picked product with strong discounts.</div>
+        <div class="price-row">
+          <div>
+            <div class="price">See on retailer</div>
+            <div class="meta">Limited stock</div>
+          </div>
+          <div style="text-align:right">
+            <a class="cta" href="https://amzn.to/48nuUMe" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="card" aria-labelledby="p3">
+        <div id="p3" class="prod-title">Deal 3</div>
+        <div class="thumb" style="background-image:url('https://via.placeholder.com/600x400?text=Product+3');"></div>
+        <div class="prod-desc">Popular pick — great balance of price and features.</div>
+        <div class="price-row">
+          <div>
+            <div class="price">See on retailer</div>
+            <div class="meta">Customer favorite</div>
+          </div>
+          <div style="text-align:right">
+            <a class="cta" href="https://amzn.to/44zk3g3" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="card" aria-labelledby="p4">
+        <div id="p4" class="prod-title">Deal 4</div>
+        <div class="thumb" style="background-image:url('https://via.placeholder.com/600x400?text=Product+4');"></div>
+        <div class="prod-desc">High-value home appliance pick.</div>
+        <div class="price-row">
+          <div>
+            <div class="price">See on retailer</div>
+            <div class="meta">Great value</div>
+          </div>
+          <div style="text-align:right">
+            <a class="cta" href="https://amzn.to/4oIWqsD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="card" aria-labelledby="p5">
+        <div id="p5" class="prod-title">Deal 5</div>
+        <div class="thumb" style="background-image:url('https://via.placeholder.com/600x400?text=Product+5');"></div>
+        <div class="prod-desc">Stylish apparel pick with a good rating.</div>
+        <div class="price-row">
+          <div>
+            <div class="price">See on retailer</div>
+            <div class="meta">Top-rated seller</div>
+          </div>
+          <div style="text-align:right">
+            <a class="cta" href="https://amzn.to/4pNKeYi" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Smart Price Tracker</strong> — Built to help you buy smarter. <br>
+          <small class="meta">Affiliate disclosure: we may earn a commission on purchases made through links on this site.</small>
+        </div>
+        <div style="text-align:right">
+          <div><a href="privacy.html">Privacy Policy</a> &nbsp; | &nbsp; <a href="contact.html">Contact</a></div>
+          <div style="font-size:13px;color:var(--muted);margin-top:8px">Contact: yourname@example.com</div>
+        </div>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
